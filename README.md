@@ -6,7 +6,7 @@ This component implements the mathematical modeling and analytical simulation of
 
 The script generates an exhaustive scientific layout analyzing the boundary behavior across three critical manufacturing stations:
 * **Asymptotic Scaling Curve:** Plots the localized evolution of $\sigma(x)$ from the high-field capillary tip up to the macroscopic equatorial limit, evaluating localized compression mechanics.
-* **Workstation Physical Markers:** Dynamically labels performance thresholds including the maximum field divergence at the Orifice Lip $\(x \approx 0\)$, the geometric acceleration boundary at the Inflection point $\(x = 0.17$ mm), and the baseline reference state at the mechanical Equator $\(x = 4.38$ mm\)$.
+* **Workstation Physical Markers:** Dynamically labels performance thresholds including the maximum field divergence at the Orifice Lip $\(x \approx 0\)$, the geometric acceleration boundary at the Inflection point $\(x = 0.17$ mm), and the baseline reference state at the mechanical Equator $\(x = 4.38$ mm\).
 
 ## 🛠️ Technical Details & Specifications
 
@@ -14,7 +14,7 @@ The script generates an exhaustive scientific layout analyzing the boundary beha
   $\[\sigma(x) = \epsilon_0 \cdot E_{\text{max}} \cdot \left(\frac{r_{\text{min}}}{r(x)}\right)\]$
   safeguarding computational metrics against grid singularities up to a calibrated electrical stress limit of $5.0 \times 10^{11}$ V/m.
 * **Core Dependencies:** `numpy`, `matplotlib`.
-* **Execution Paradigm:** Employs advanced standard MathText parsing (via LaTeX `$\sigma$` formatting vectors) to plot crisp, publication-ready physical graphs suitable for laboratory analysis.
+* **Execution Paradigm:** Employs advanced standard MathText parsing (via LaTeX $`\sigma`$ formatting vectors) to plot crisp, publication-ready physical graphs suitable for laboratory analysis.
 
 ## 🚀 Quick Start
 
