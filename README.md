@@ -11,7 +11,7 @@ The script generates an exhaustive scientific layout analyzing the boundary beha
 ## 🛠️ Technical Details & Specifications
 
 * **Mathematical Foundations:** Computes electrostatic field constraints based on the structural profile thickness, defining the local density via boundary layer rules:
-  $\[\sigma(x) = \epsilon_0 \cdot E_{\text{max}} \cdot \left(\frac{r_{\text{min}}}{r(x)}\right)\]$
+  $\sigma(x) = \epsilon_0 \cdot E_{\text{max}} \cdot \left(\frac{r_{\text{min}}}{r(x)}\right)$
   safeguarding computational metrics against grid singularities up to a calibrated electrical stress limit of $5.0 \times 10^{11}$ V/m.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs advanced standard MathText parsing (via LaTeX $`\sigma`$ formatting vectors) to plot crisp, publication-ready physical graphs suitable for laboratory analysis.
